@@ -1,3 +1,3 @@
 student details
 name : AAA
-dept : CSE
+dept : Computer Science and Engineering
